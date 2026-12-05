@@ -15,7 +15,7 @@ CSV -> input checks -> features -> AI model (capacity, Ah) -> decision logic -> 
 ## Install and run (about 5 minutes)
 Requires **Python 3.9–3.12** (tested on 3.9 on macOS and 3.10 on Linux; the pinned versions do not install on 3.13).
 ```bash
-git clone <this repository> && cd battery-soh-estimation
+git clone https://github.com/biishnuthapa/battery-soh.git && cd battery-soh-estimation
 python3 -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
