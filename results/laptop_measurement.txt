@@ -1,0 +1,13 @@
+== Laptop measurement (R5: GUI response time, R7: memory) ==
+OS: macOS-26.5.1-arm64-arm-64bit
+Python: 3.9.6
+Logical CPUs: 10
+RAM: 16.0 GB
+machdep.cpu.brand_string: Apple M5
+hw.model: Mac17,3
+NASA 18650: n=10 | median 0.23 s | max 0.24 s
+NASA 18650 (first, incl. model load): n=1 | median 0.05 s | max 0.05 s
+Oxford Kokam: n=10 | median 0.16 s | max 0.35 s
+Oxford Kokam (first, incl. model load): n=1 | median 0.12 s | max 0.12 s
+Peak memory of the app process (incl. children): 311 MB
+R5 target: <= 3 s per result. R7 target: < 2 GB, laptop CPU, no GPU/cloud.

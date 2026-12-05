@@ -1,0 +1,65 @@
+profile,file,expected,status,pass,reason
+nasa_18650_24C,nasa0_voltage_in_mV.csv,Rejected,Rejected,True,Voltage range: 3644.90–4214.72 V
+nasa_18650_24C,nasa0_temperature_in_K.csv,Rejected,Rejected,True,Temperature range: 297.1–300.4 °C (allowed 18–40 °C)
+nasa_18650_24C,nasa0_current_sign_flipped.csv,Rejected,Rejected,True,"Charging protocol: charging current -1.49 A, profile expects 1.50 A ± 10%"
+nasa_18650_24C,nasa0_nan_10pct_rows.csv,Rejected,Rejected,True,Numeric values: 78 of 789 rows non-numeric or empty
+nasa_18650_24C,nasa0_text_in_numeric_column.csv,accepted (<=1 % bad rows tolerated),Estimated,True,
+nasa_18650_24C,nasa0_duplicate_timestamp.csv,Rejected,Rejected,True,Time order: time goes backwards or repeats at 1 rows
+nasa_18650_24C,nasa0_coarse_sampling_every_40th_row.csv,Rejected,Rejected,True,Length: 20 rows (minimum 100)
+nasa_18650_24C,nasa0_only_50_rows.csv,Rejected,Rejected,True,Length: 50 rows (minimum 100)
+nasa_18650_24C,nasa0_missing_voltage_column.csv,Rejected,Rejected,True,Columns: Missing column(s): voltage_V
+nasa_18650_24C,nasa1_voltage_in_mV.csv,Rejected,Rejected,True,Voltage range: 3442.54–4214.73 V
+nasa_18650_24C,nasa1_temperature_in_K.csv,Rejected,Rejected,True,Temperature range: 297.2–302.6 °C (allowed 18–40 °C)
+nasa_18650_24C,nasa1_current_sign_flipped.csv,Rejected,Rejected,True,"Charging protocol: charging current -1.49 A, profile expects 1.50 A ± 10%"
+nasa_18650_24C,nasa1_nan_10pct_rows.csv,Rejected,Rejected,True,Numeric values: 380 of 3806 rows non-numeric or empty
+nasa_18650_24C,nasa1_text_in_numeric_column.csv,accepted (<=1 % bad rows tolerated),Estimated,True,
+nasa_18650_24C,nasa1_duplicate_timestamp.csv,Rejected,Rejected,True,Time order: time goes backwards or repeats at 1 rows
+nasa_18650_24C,nasa1_coarse_sampling_every_40th_row.csv,Rejected,Rejected,True,Length: 96 rows (minimum 100)
+nasa_18650_24C,nasa1_only_50_rows.csv,Rejected,Rejected,True,Length: 50 rows (minimum 100)
+nasa_18650_24C,nasa1_missing_voltage_column.csv,Rejected,Rejected,True,Columns: Missing column(s): voltage_V
+nasa_18650_24C,nasa_semicolon_delimiter.csv,Rejected,Rejected,True,"Columns: Missing column(s): time_s, voltage_V, current_A, temperature_C"
+nasa_18650_24C,nasa_header_only.csv,Rejected,Rejected,True,File: File has a header but no data rows
+nasa_18650_24C,nasa_empty_file.csv,Rejected,Rejected,True,File: File is empty
+nasa_18650_24C,nasa_binary_garbage.csv,Rejected,Rejected,True,File: File is not a text CSV (binary content)
+oxford_kokam_740mAh_40C,oxford0_voltage_in_mV.csv,Rejected,Rejected,True,Voltage range: 2718.24–4199.80 V
+oxford_kokam_740mAh_40C,oxford0_temperature_in_K.csv,Rejected,Rejected,True,Temperature range: 312.3–314.4 °C (allowed 36–45 °C)
+oxford_kokam_740mAh_40C,oxford0_current_sign_flipped.csv,Rejected,Rejected,True,"Charging protocol: charging current -0.74 A, profile expects 0.74 A ± 10%"
+oxford_kokam_740mAh_40C,oxford0_nan_10pct_rows.csv,Rejected,Rejected,True,Numeric values: 345 of 3458 rows non-numeric or empty
+oxford_kokam_740mAh_40C,oxford0_text_in_numeric_column.csv,accepted (<=1 % bad rows tolerated),Estimated,True,
+oxford_kokam_740mAh_40C,oxford0_duplicate_timestamp.csv,Rejected,Rejected,True,Time order: time goes backwards or repeats at 1 rows
+oxford_kokam_740mAh_40C,oxford0_coarse_sampling_every_40th_row.csv,Rejected,Rejected,True,Length: 87 rows (minimum 100)
+oxford_kokam_740mAh_40C,oxford0_only_50_rows.csv,Rejected,Rejected,True,Length: 50 rows (minimum 100)
+oxford_kokam_740mAh_40C,oxford0_missing_voltage_column.csv,Rejected,Rejected,True,Columns: Missing column(s): voltage_V
+oxford_kokam_740mAh_40C,oxford1_voltage_in_mV.csv,Rejected,Rejected,True,Voltage range: 2738.74–4199.93 V
+oxford_kokam_740mAh_40C,oxford1_temperature_in_K.csv,Rejected,Rejected,True,Temperature range: 312.5–314.8 °C (allowed 36–45 °C)
+oxford_kokam_740mAh_40C,oxford1_current_sign_flipped.csv,Rejected,Rejected,True,"Charging protocol: charging current -0.74 A, profile expects 0.74 A ± 10%"
+oxford_kokam_740mAh_40C,oxford1_nan_10pct_rows.csv,Rejected,Rejected,True,Numeric values: 292 of 2929 rows non-numeric or empty
+oxford_kokam_740mAh_40C,oxford1_text_in_numeric_column.csv,accepted (<=1 % bad rows tolerated),Estimated,True,
+oxford_kokam_740mAh_40C,oxford1_duplicate_timestamp.csv,Rejected,Rejected,True,Time order: time goes backwards or repeats at 1 rows
+oxford_kokam_740mAh_40C,oxford1_coarse_sampling_every_40th_row.csv,Rejected,Rejected,True,Length: 74 rows (minimum 100)
+oxford_kokam_740mAh_40C,oxford1_only_50_rows.csv,Rejected,Rejected,True,Length: 50 rows (minimum 100)
+oxford_kokam_740mAh_40C,oxford1_missing_voltage_column.csv,Rejected,Rejected,True,Columns: Missing column(s): voltage_V
+oxford_kokam_740mAh_40C,oxford_semicolon_delimiter.csv,Rejected,Rejected,True,"Columns: Missing column(s): time_s, voltage_V, current_A, temperature_C"
+oxford_kokam_740mAh_40C,oxford_header_only.csv,Rejected,Rejected,True,File: File has a header but no data rows
+oxford_kokam_740mAh_40C,oxford_empty_file.csv,Rejected,Rejected,True,File: File is empty
+oxford_kokam_740mAh_40C,oxford_binary_garbage.csv,Rejected,Rejected,True,File: File is not a text CSV (binary content)
+nasa_18650_24C,broken_00_missing_column.csv,Rejected,Rejected,True,Columns: Missing column(s): temperature_C
+nasa_18650_24C,broken_01_stopped_before_cv.csv,Rejected,Rejected,True,Complete charge: voltage spans 3.24→4.19 V; needs ≤3.9 V and ≥4.19 V
+nasa_18650_24C,broken_02_started_partly_charged.csv,Rejected,Rejected,True,Complete charge: voltage spans 4.00→4.20 V; needs ≤3.9 V and ≥4.19 V
+nasa_18650_24C,broken_03_wrong_current_1A.csv,Rejected,Rejected,True,"Charging protocol: charging current 1.01 A, profile expects 1.50 A ± 10%"
+nasa_18650_24C,broken_04_time_shuffled.csv,Rejected,Rejected,True,Time order: time goes backwards or repeats at 1852 rows
+nasa_18650_24C,broken_05_missing_column.csv,Rejected,Rejected,True,Columns: Missing column(s): temperature_C
+nasa_18650_24C,broken_06_stopped_before_cv.csv,Rejected,Rejected,True,Complete charge: voltage spans 3.30→4.19 V; needs ≤3.9 V and ≥4.19 V
+nasa_18650_24C,broken_07_started_partly_charged.csv,Rejected,Rejected,True,Complete charge: voltage spans 4.00→4.20 V; needs ≤3.9 V and ≥4.19 V
+nasa_18650_24C,broken_08_wrong_current_1A.csv,Rejected,Rejected,True,"Charging protocol: charging current 1.01 A, profile expects 1.50 A ± 10%"
+nasa_18650_24C,broken_09_time_shuffled.csv,Rejected,Rejected,True,Time order: time goes backwards or repeats at 1855 rows
+nasa_18650_24C,broken_10_missing_column.csv,Rejected,Rejected,True,Columns: Missing column(s): temperature_C
+nasa_18650_24C,broken_11_stopped_before_cv.csv,Rejected,Rejected,True,Complete charge: voltage spans 2.99→4.19 V; needs ≤3.9 V and ≥4.19 V
+nasa_18650_24C,broken_12_started_partly_charged.csv,Rejected,Rejected,True,Complete charge: voltage spans 4.00→4.20 V; needs ≤3.9 V and ≥4.19 V
+nasa_18650_24C,broken_13_wrong_current_1A.csv,Rejected,Rejected,True,"Charging protocol: charging current 1.01 A, profile expects 1.50 A ± 10%"
+nasa_18650_24C,broken_14_time_shuffled.csv,Rejected,Rejected,True,Time order: time goes backwards or repeats at 1530 rows
+nasa_18650_24C,broken_15_missing_column.csv,Rejected,Rejected,True,Columns: Missing column(s): temperature_C
+nasa_18650_24C,broken_16_stopped_before_cv.csv,Rejected,Rejected,True,Complete charge: voltage spans 3.30→4.19 V; needs ≤3.9 V and ≥4.19 V
+nasa_18650_24C,broken_17_started_partly_charged.csv,Rejected,Rejected,True,Complete charge: voltage spans 4.00→4.20 V; needs ≤3.9 V and ≥4.19 V
+nasa_18650_24C,broken_18_wrong_current_1A.csv,Rejected,Rejected,True,"Charging protocol: charging current 1.01 A, profile expects 1.50 A ± 10%"
+nasa_18650_24C,broken_19_time_shuffled.csv,Rejected,Rejected,True,Time order: time goes backwards or repeats at 1924 rows

@@ -1,0 +1,11 @@
+# Tested with Python 3.9.6 on macOS (Apple M5). Exact versions used for all reported results on the laptop.
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib==3.9.4
+joblib==1.5.3
+streamlit==1.50.0
+# Only for the laptop measurement script (scripts/measure_gui_latency.py):
+playwright==1.60.0
+psutil==7.2.2

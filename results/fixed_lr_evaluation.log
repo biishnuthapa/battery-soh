@@ -1,0 +1,27 @@
+628 valid sessions from cells ['B0005', 'B0006', 'B0007', 'B0018']
+Development evaluation; empirical bands, no coverage guarantee.
+Model policy: fixed_linear_regression. Deployed model family fixed to linear regression (no per-fold selection). Reason: capacity keeps fading below the training label range and tree models cannot extrapolate; per-fold selection on 2-3 cells was unstable. This choice was informed by development results on these same 4 NASA cells, so it must be confirmed on cells not used during development.
+Compared Baseline: training mean
+Compared Baseline: line on q_window
+Compared Linear regression
+Compared Random forest
+Compared Gradient boosting
+Compared Gaussian process
+Finished B0005: Linear regression, coverage=100.00%
+Finished B0006: Linear regression, coverage=78.31%
+Finished B0007: Linear regression, coverage=100.00%
+Finished B0018: Linear regression, coverage=100.00%
+
+Per-cell results:
+test_cell    selected_model  n_test  MAE_soh_pts  max_err_soh_pts  band_soh_pts  average_full_width_soh_pts  coverage_pct  R3_pass  best_baseline_MAE  baseline_improvement_pct  R1_pass  R2_pass
+    B0005 Linear regression     166        2.020            8.733        25.240                      50.480       100.000     True              2.885                    29.999     True    False
+    B0006 Linear regression     166        3.144           10.388         5.495                      10.989        78.313    False              3.555                    11.557    False    False
+    B0007 Linear regression     166        1.283            5.548        10.440                      20.881       100.000     True              3.341                    61.607     True     True
+    B0018 Linear regression     130        1.560            7.093        17.803                      35.607       100.000     True              2.276                    31.475     True     True
+
+Aggregate results:
+       weighting  MAE_soh_pts              best_baseline  baseline_MAE_soh_pts  baseline_improvement_pct  coverage_pct  average_full_width_soh_pts  R1_pass  R2_pass  R3_all_cells_pass
+      equal_cell        2.002 Baseline: line on q_window                 3.014                    33.599        94.578                      29.489     True     True              False
+session_weighted        2.027 Baseline: line on q_window                 3.057                    33.689        94.268                      29.138     True     True              False
+saved results/fixed_lr_pred_vs_true.png
+saved results/fixed_lr_coverage_width.png

@@ -1,0 +1,2 @@
+dataset,cells,sessions,MAE_equal_cell,best_baseline_MAE,improvement_pct,coverage_equal_cell,avg_full_width,R1_pass,R2_pass,R3_all_cells_pass
+Oxford,8,513,0.3919086883356003,1.2661309754272825,69.04674982749376,94.42048457794823,2.1640592267443592,True,True,False

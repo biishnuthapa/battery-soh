@@ -1,0 +1,127 @@
+{
+  "frozen_at": "2026-11-20T16:37:22",
+  "config": {
+    "profiles": {
+      "nasa_18650_24C": {
+        "key": "nasa_18650_24C",
+        "label": "NASA 18650 Li-ion, 2.0 Ah, CC 1.5 A to 4.2 V, CV to 20 mA, ~24 \u00b0C",
+        "rated_capacity_Ah": 2.0,
+        "cc_current_A": 1.5,
+        "cc_current_tol": 0.1,
+        "v_max": 4.2,
+        "v_window": [
+          3.9,
+          4.15
+        ],
+        "cv_end_current_A": 0.5,
+        "temp_range_C": [
+          18.0,
+          40.0
+        ],
+        "max_median_dt_s": 30.0,
+        "min_rows": 100,
+        "has_cv": true,
+        "features": [
+          "q_window_Ah",
+          "t_window_s",
+          "q_cv_Ah",
+          "t_cv_s",
+          "ic_peak_AhV",
+          "ic_peak_V",
+          "dT_cc_C"
+        ],
+        "use_uncertainty_check": false
+      },
+      "oxford_kokam_740mAh_40C": {
+        "key": "oxford_kokam_740mAh_40C",
+        "label": "Oxford Kokam pouch, 0.74 Ah, CC 0.74 A to 4.2 V (no CV), ~40 \u00b0C",
+        "rated_capacity_Ah": 0.74,
+        "cc_current_A": 0.74,
+        "cc_current_tol": 0.1,
+        "v_max": 4.2,
+        "v_window": [
+          3.7,
+          4.0
+        ],
+        "cv_end_current_A": 0.0,
+        "temp_range_C": [
+          36.0,
+          45.0
+        ],
+        "max_median_dt_s": 30.0,
+        "min_rows": 100,
+        "has_cv": false,
+        "features": [
+          "q_window_Ah",
+          "t_window_s",
+          "ic_peak_AhV",
+          "ic_peak_V",
+          "dT_cc_C"
+        ],
+        "use_uncertainty_check": true
+      }
+    },
+    "model": {
+      "policy": "fixed_linear_regression",
+      "family": "StandardScaler + LinearRegression"
+    },
+    "band": {
+      "method": "empirical_cell_aware_max_q90",
+      "percentile": 0.9,
+      "rule": "max over training cells of the 90th-percentile |error| of a model fitted without that cell"
+    },
+    "decision": {
+      "range_margin": "10 % of training span per feature",
+      "label_margin_Ah": 0.05,
+      "uncertainty_check": {
+        "nasa_18650_24C": false,
+        "oxford_kokam_740mAh_40C": true
+      },
+      "uncertainty_threshold": "leave-one-cell-out sub-model spread > band half-width"
+    },
+    "training_cells": {
+      "nasa_18650_24C": [
+        "B0005",
+        "B0006",
+        "B0007",
+        "B0018"
+      ],
+      "oxford_kokam_740mAh_40C": [
+        "OX1",
+        "OX2",
+        "OX3",
+        "OX4",
+        "OX5",
+        "OX6",
+        "OX7",
+        "OX8"
+      ]
+    },
+    "development_only_cells": [
+      "B0005",
+      "B0006",
+      "B0007",
+      "B0018",
+      "B0036",
+      "OX1",
+      "OX2",
+      "OX3",
+      "OX4",
+      "OX5",
+      "OX6",
+      "OX7",
+      "OX8"
+    ]
+  },
+  "sha256": {
+    "soh/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soh/calibration.py": "9001d94689bb02a88cdff262d0b6c8de5776274afef3366ec2ad9ad525bfe415",
+    "soh/checks.py": "1b8aef197d00c10db3754a25088530f82aecce9681418e5e53a6d79071f738cf",
+    "soh/features.py": "418c1e975c87825992187ed0604eb4100b434bc6c94d93921a9814fc33178f5b",
+    "soh/nasa_loader.py": "779a47d1eb43ba278e27e4c255e2d5141f9fa84c5ccada5ddd1ec5b7e02acf87",
+    "soh/pipeline.py": "deb561ecdbc86e294d3f1916a3f0aee64d95c46a83516f9943e2e9410e66ecd2",
+    "soh/profiles.py": "09eeee96fe0a013216af9963b0bd6679706733540564c0fe1197f36c614db395",
+    "data/features.csv": "5c605e53b5338603299f588b1c92e6022e17f3d427564775c07235b1ad14e2f0",
+    "results/oxford_features.csv": "ee2ef2ce50b6675ec7fc6c79ab078de6e4b8f6c8a0aee758b19e0596ca31732a"
+  }
+}

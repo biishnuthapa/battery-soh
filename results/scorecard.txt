@@ -1,0 +1,15 @@
+Req  Target                         NASA (dev, 4 cells)           Oxford (dev, 8 cells)
+R1   MAE <= 3 SOH pts               2.00  PASS                   0.39  PASS
+R2   >= 30 % below best baseline    33.6 % PASS                  69.0 % PASS
+R3   >= 85 % in band, every cell   worst B0006 78.3 % FAIL       worst OX4 76.1 % FAIL
+R4   100 % of broken files reject  60/60 rejected, 0 crashes  PASS
+R6   >= 95 % unsupported flagged   NASA 4/43/44 C: 100.0 % of 1248; wrong type: 522/522  PASS
+R5   GUI result <= 3 s (laptop)   NASA 18650: n=10 | median 0.23 s ; Oxford Kokam: n=10 | median 0.16 s
+R7   < 2 GB, laptop CPU, no GPU   RAM: 16.0 GB ; machdep.cpu.brand_string: Apple M5 ; peak app memory: 311 MB
+
+Final test (frozen system, unused cells B0033/34/38/39/40; labels at 4 A, so R1/R3 not testable):
+  B0033: 196 sessions, 142 Estimated / 45 Out of range / 9 Rejected; trend r = 0.60; offset +15.4 pts
+  B0034: 196 sessions, 194 Estimated / 1 Out of range / 1 Rejected; trend r = 0.65; offset +16.3 pts
+  B0038: 12 sessions, 4 Estimated / 8 Out of range / 0 Rejected; trend r = -0.07; offset +35.7 pts
+  B0039: 12 sessions, 0 Estimated / 12 Out of range / 0 Rejected; trend r = -0.43; offset +35.3 pts
+  B0040: 12 sessions, 11 Estimated / 1 Out of range / 0 Rejected; trend r = -0.64; offset +38.2 pts

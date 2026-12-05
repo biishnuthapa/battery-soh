@@ -1,0 +1,24 @@
+file,kind,status,pass,reason
+broken_00_missing_column.csv,broken,Rejected,True,Columns: Missing column(s): temperature_C
+broken_01_stopped_before_cv.csv,broken,Rejected,True,Complete charge: voltage spans 3.24→4.19 V; needs ≤3.9 V and ≥4.19 V
+broken_02_started_partly_charged.csv,broken,Rejected,True,Complete charge: voltage spans 4.00→4.20 V; needs ≤3.9 V and ≥4.19 V
+broken_03_wrong_current_1A.csv,broken,Rejected,True,"Charging protocol: charging current 1.01 A, profile expects 1.50 A ± 10%"
+broken_04_time_shuffled.csv,broken,Rejected,True,Time order: time goes backwards or repeats at 1852 rows
+broken_05_missing_column.csv,broken,Rejected,True,Columns: Missing column(s): temperature_C
+broken_06_stopped_before_cv.csv,broken,Rejected,True,Complete charge: voltage spans 3.30→4.19 V; needs ≤3.9 V and ≥4.19 V
+broken_07_started_partly_charged.csv,broken,Rejected,True,Complete charge: voltage spans 4.00→4.20 V; needs ≤3.9 V and ≥4.19 V
+broken_08_wrong_current_1A.csv,broken,Rejected,True,"Charging protocol: charging current 1.01 A, profile expects 1.50 A ± 10%"
+broken_09_time_shuffled.csv,broken,Rejected,True,Time order: time goes backwards or repeats at 1855 rows
+broken_10_missing_column.csv,broken,Rejected,True,Columns: Missing column(s): temperature_C
+broken_11_stopped_before_cv.csv,broken,Rejected,True,Complete charge: voltage spans 2.99→4.19 V; needs ≤3.9 V and ≥4.19 V
+broken_12_started_partly_charged.csv,broken,Rejected,True,Complete charge: voltage spans 4.00→4.20 V; needs ≤3.9 V and ≥4.19 V
+broken_13_wrong_current_1A.csv,broken,Rejected,True,"Charging protocol: charging current 1.01 A, profile expects 1.50 A ± 10%"
+broken_14_time_shuffled.csv,broken,Rejected,True,Time order: time goes backwards or repeats at 1530 rows
+broken_15_missing_column.csv,broken,Rejected,True,Columns: Missing column(s): temperature_C
+broken_16_stopped_before_cv.csv,broken,Rejected,True,Complete charge: voltage spans 3.30→4.19 V; needs ≤3.9 V and ≥4.19 V
+broken_17_started_partly_charged.csv,broken,Rejected,True,Complete charge: voltage spans 4.00→4.20 V; needs ≤3.9 V and ≥4.19 V
+broken_18_wrong_current_1A.csv,broken,Rejected,True,"Charging protocol: charging current 1.01 A, profile expects 1.50 A ± 10%"
+broken_19_time_shuffled.csv,broken,Rejected,True,Time order: time goes backwards or repeats at 1924 rows
+B0007_c000_cap1.891Ah.csv,good,Estimated,True,
+B0007_c287_cap1.611Ah.csv,good,Estimated,True,
+B0007_c612_cap1.432Ah.csv,good,Estimated,True,

@@ -1,0 +1,17 @@
+model                        Linear regression
+train_cells                  B0005|B0006|B0007|B0018
+n_sessions                   196
+n_rejected                   1
+n_out_of_range               111
+n_scored                     195
+MAE_soh_pts                  5.885
+max_err_soh_pts              11.431
+band_soh_pts                 6.283
+average_full_width_soh_pts   12.567
+coverage_pct                 56.923
+R3_pass                      False
+mean_baseline_MAE_soh_pts    6.010
+status
+Out of range    111
+Estimated        84
+Rejected          1

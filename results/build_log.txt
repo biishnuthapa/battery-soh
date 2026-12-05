@@ -1,0 +1,22 @@
+       sessions  cap_first  cap_last
+cell                                
+B0005       167   1.856487  1.325079
+B0006       167   2.035338  1.185675
+B0007       167   1.891052  1.432455
+B0018       132   1.855005  1.341051
+
+Sessions passing input checks per cell:
+       sum  size
+cell            
+B0005  166   167
+B0006  166   167
+B0007  166   167
+B0018  130   132
+
+Rejection reasons:
+reject_reason
+Voltage range        3
+Charging protocol    2
+Name: count, dtype: int64
+
+Wrote 3 example files and 20 broken files.

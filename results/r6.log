@@ -1,0 +1,11 @@
+         n  cells  flagged_pct  flagged_pct_without_temp_check
+4.0    990     16        100.0                            87.3
+43.0   156      4        100.0                            95.5
+44.0   102      3        100.0                             1.0
+all   1248     23        100.0                            81.2
+
+Without temperature check:
+ status_without_temp_check
+Out of range    860
+Estimated       234
+Rejected        154

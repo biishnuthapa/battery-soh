@@ -1,0 +1,2 @@
+model,train_cells,n_sessions,n_rejected,n_out_of_range,n_scored,MAE_soh_pts,max_err_soh_pts,band_soh_pts,average_full_width_soh_pts,coverage_pct,R3_pass,mean_baseline_MAE_soh_pts
+Linear regression,B0005|B0006|B0007|B0018,196,1,111,195,5.8848311355197875,11.431242120961361,6.283434608176075,12.56686921635215,56.92307692307692,False,6.009606943682538

@@ -1,0 +1,3 @@
+weighting,MAE_soh_pts,best_baseline,baseline_MAE_soh_pts,baseline_improvement_pct,coverage_pct,average_full_width_soh_pts,R1_pass,R2_pass,R3_all_cells_pass
+equal_cell,2.001624901938237,Baseline: line on q_window,3.014433908861112,33.598646961396675,94.57831325301206,29.48915721029625,True,True,False
+session_weighted,2.026946830751916,Baseline: line on q_window,3.056741842955017,33.68930269909796,94.26751592356688,29.138461623801373,True,True,False
