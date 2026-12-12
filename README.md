@@ -15,7 +15,7 @@ CSV -> input checks -> features -> AI model (capacity, Ah) -> decision logic -> 
 ## Install and run (about 5 minutes)
 Requires **Python 3.9–3.12** (tested on 3.9 on macOS and 3.10 on Linux; the pinned versions do not install on 3.13).
 ```bash
-git clone https://github.com/biishnuthapa/battery-soh.git && cd battery-soh-estimation
+git clone https://github.com/biishnuthapa/battery-soh.git && cd battery-soh
 python3 -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -53,6 +53,7 @@ To rebuild these folders from the original downloads: `python scripts/extract_na
 | Laptop timing and memory (R5, R7) | `python scripts/measure_gui_latency.py` | included tables | `results/laptop_measurement.txt` |
 | R1-R7 summary | `python scripts/scorecard.py` | included tables | `results/scorecard.txt` |
 | Report figures | `python scripts/make_figures.py` | `raw/` + saved results | `results/dev_investigation.png`, `results/final_test_plot.png`, `docs/figures/` |
+| Limitations study (gaps, current, B0040) | `python scripts/limitations_study.py` | `data/examples/`, `raw_other/` | `results/limitations_*`, `data/limitations_demo/` |
 | Backup demo video | `python tests/record_demo.py <out_dir>` (app running on port 8599) | GUI | `.webm` video |
 
 `build_dataset.py` and `evaluate_oxford.py` rewrite the frozen feature tables. If you rerun them,
@@ -67,5 +68,9 @@ the shipped tables are the frozen ones.
   so R1/R3 cannot be judged; estimates track the fade only moderately. See `docs/final_test_limitation.md`.
 - R4 (60/60 broken files rejected), R5 (0.23 s GUI response on the laptop), R6 (100 % of
   unsupported sessions flagged), R7 (311 MB peak) pass.
+
+- **Known limitations** (`docs/limitations.md`): a single long sampling gap and a partial change in
+  charging current are not detected (estimate shifts by up to 9-10 points while still "Estimated");
+  an unsupported cell with the same charging (B0040) passes every check and is estimated far too high.
 
 See `docs/CODE_GUIDE.md` for what each file does and the main design decisions.

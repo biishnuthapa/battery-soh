@@ -1,0 +1,6 @@
+cell,role,distance_median,flagged_pct_margin_10,flagged_pct_margin_0
+B0005,"development cell, held out (model works: MAE 1.3-3.1 pts)",3.3,7.2,25.3
+B0006,"development cell, held out (model works: MAE 1.3-3.1 pts)",10.2,56.6,68.1
+B0007,"development cell, held out (model works: MAE 1.3-3.1 pts)",18.6,0.0,1.8
+B0018,"development cell, held out (model works: MAE 1.3-3.1 pts)",6.3,70.8,76.9
+B0040,unsupported cell (estimate ~40 pts too high),10.2,8.3,91.7

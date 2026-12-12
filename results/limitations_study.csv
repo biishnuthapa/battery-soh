@@ -1,0 +1,46 @@
+group,case,source,status,soh_pct,change_vs_original_pts,model_disagreement_Ah,disagreement_above_band,reason
+0 Original,original file,B0007_c000_cap1.891Ah,Estimated,89.6,,0.175,False,
+1 Sampling gaps,gap 5 min in CC window,B0007_c000_cap1.891Ah,Estimated,83.2,-6.4,0.232,True,
+1 Sampling gaps,gap 10 min in CC window,B0007_c000_cap1.891Ah,Rejected,,,,,Complete charge: voltage spans 4.17→4.21 V; needs ≤3.9 V and ≥4.19 V
+1 Sampling gaps,gap 20 min in CC window,B0007_c000_cap1.891Ah,Rejected,,,,,Complete charge: voltage spans 4.17→4.21 V; needs ≤3.9 V and ≥4.19 V
+1 Sampling gaps,every 10th row kept,B0007_c000_cap1.891Ah,Rejected,,,,,Length: 79 rows (minimum 100)
+1 Sampling gaps,every 20th row kept,B0007_c000_cap1.891Ah,Rejected,,,,,Length: 40 rows (minimum 100)
+2 Inconsistent current,current x1.3 on first 40% of window,B0007_c000_cap1.891Ah,Estimated,88.7,-0.9,0.331,True,
+2 Inconsistent current,current alternating +/-0.5 A,B0007_c000_cap1.891Ah,Rejected,,,,,"Charging protocol: charging current 0.99 A, profile expects 1.50 A ± 10%"
+2 Inconsistent current,current x0.7 whole window,B0007_c000_cap1.891Ah,Rejected,,,,,"Charging protocol: charging current 1.04 A, profile expects 1.50 A ± 10%"
+3 Similar unsupported battery (simulated),cell with 25% more capacity,B0007_c000_cap1.891Ah,Estimated,93.3,3.7,0.108,False,
+3 Similar unsupported battery (simulated),cell with 25% less capacity,B0007_c000_cap1.891Ah,Out of range,85.9,-3.7,0.379,True,"feature 'q_cv_Ah' = 0.2521 is outside the training range [0.3172, 0.5212]"
+0 Original,original file,B0007_c287_cap1.611Ah,Estimated,80.1,,0.329,True,
+1 Sampling gaps,gap 5 min in CC window,B0007_c287_cap1.611Ah,Estimated,78.7,-1.4,0.33,True,
+1 Sampling gaps,gap 10 min in CC window,B0007_c287_cap1.611Ah,Estimated,76.6,-3.5,0.34,True,
+1 Sampling gaps,gap 20 min in CC window,B0007_c287_cap1.611Ah,Estimated,71.0,-9.0,0.391,True,
+1 Sampling gaps,every 10th row kept,B0007_c287_cap1.611Ah,Estimated,80.5,0.4,0.327,True,
+1 Sampling gaps,every 20th row kept,B0007_c287_cap1.611Ah,Rejected,,,,,Sampling: median step 58.1 s (limit 30 s)
+2 Inconsistent current,current x1.3 on first 40% of window,B0007_c287_cap1.611Ah,Estimated,90.0,10.0,2.435,True,
+2 Inconsistent current,current alternating +/-0.5 A,B0007_c287_cap1.611Ah,Estimated,80.1,0.0,0.333,True,
+2 Inconsistent current,current x0.7 whole window,B0007_c287_cap1.611Ah,Rejected,,,,,"Charging protocol: charging current 1.04 A, profile expects 1.50 A ± 10%"
+3 Similar unsupported battery (simulated),cell with 25% more capacity,B0007_c287_cap1.611Ah,Estimated,86.6,6.6,0.291,True,
+3 Similar unsupported battery (simulated),cell with 25% less capacity,B0007_c287_cap1.611Ah,Out of range,73.5,-6.6,0.454,True,"feature 'q_cv_Ah' = 0.2718 is outside the training range [0.3172, 0.5212]"
+0 Original,original file,B0007_c612_cap1.432Ah,Estimated,74.9,,0.26,True,
+1 Sampling gaps,gap 5 min in CC window,B0007_c612_cap1.432Ah,Estimated,74.5,-0.4,0.261,True,
+1 Sampling gaps,gap 10 min in CC window,B0007_c612_cap1.432Ah,Estimated,73.4,-1.5,0.277,True,
+1 Sampling gaps,gap 20 min in CC window,B0007_c612_cap1.432Ah,Estimated,70.3,-4.6,0.36,True,
+1 Sampling gaps,every 10th row kept,B0007_c612_cap1.432Ah,Estimated,74.8,-0.1,0.226,True,
+1 Sampling gaps,every 20th row kept,B0007_c612_cap1.432Ah,Rejected,,,,,Sampling: median step 58.2 s (limit 30 s)
+2 Inconsistent current,current x1.3 on first 40% of window,B0007_c612_cap1.432Ah,Estimated,78.7,3.8,1.959,True,
+2 Inconsistent current,current alternating +/-0.5 A,B0007_c612_cap1.432Ah,Estimated,74.9,0.0,0.265,True,
+2 Inconsistent current,current x0.7 whole window,B0007_c612_cap1.432Ah,Rejected,,,,,"Charging protocol: charging current 1.04 A, profile expects 1.50 A ± 10%"
+3 Similar unsupported battery (simulated),cell with 25% more capacity,B0007_c612_cap1.432Ah,Estimated,79.1,4.2,0.234,True,
+3 Similar unsupported battery (simulated),cell with 25% less capacity,B0007_c612_cap1.432Ah,Out of range,70.7,-4.2,0.413,True,"feature 'q_cv_Ah' = 0.2928 is outside the training range [0.3172, 0.5212]"
+3 Similar unsupported battery (real B0040),charge cycle 2,B0040 label 0.791 Ah at 4 A = 39.6 %,Estimated,82.6,,0.145,False,
+3 Similar unsupported battery (real B0040),charge cycle 5,B0040 label 0.787 Ah at 4 A = 39.3 %,Estimated,82.3,,0.114,False,
+3 Similar unsupported battery (real B0040),charge cycle 7,B0040 label 0.780 Ah at 4 A = 39.0 %,Estimated,81.1,,0.096,False,
+3 Similar unsupported battery (real B0040),charge cycle 9,B0040 label 0.763 Ah at 4 A = 38.1 %,Estimated,80.9,,0.086,False,
+3 Similar unsupported battery (real B0040),charge cycle 11,B0040 label 0.741 Ah at 4 A = 37.0 %,Estimated,80.8,,0.093,False,
+3 Similar unsupported battery (real B0040),charge cycle 14,B0040 label 0.778 Ah at 4 A = 38.9 %,Estimated,76.9,,0.114,False,
+3 Similar unsupported battery (real B0040),charge cycle 18,B0040 label 0.773 Ah at 4 A = 38.7 %,Estimated,77.6,,0.146,False,
+3 Similar unsupported battery (real B0040),charge cycle 21,B0040 label 0.759 Ah at 4 A = 37.9 %,Estimated,80.8,,0.089,False,
+3 Similar unsupported battery (real B0040),charge cycle 23,B0040 label 0.741 Ah at 4 A = 37.0 %,Estimated,80.9,,0.098,False,
+3 Similar unsupported battery (real B0040),charge cycle 25,B0040 label 0.745 Ah at 4 A = 37.2 %,Estimated,80.4,,0.134,False,
+3 Similar unsupported battery (real B0040),charge cycle 27,B0040 label 0.715 Ah at 4 A = 35.7 %,Estimated,80.9,,0.105,False,
+3 Similar unsupported battery (real B0040),charge cycle 30,B0040 label 1.708 Ah at 4 A = 85.4 %,Out of range,75.7,,0.128,False,"feature 'ic_peak_AhV' = 1.656 is outside the training range [2.128, 5.908]"
